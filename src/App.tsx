@@ -16,7 +16,7 @@ export default App;*/}
 
 import { useState } from "react";
 import Login from "./login";
-import Register from "./register"
+import Register from "./registerform"
 function App(){
   const [isRegistered, setIsRegistered] = useState<boolean>(true);
   return(
