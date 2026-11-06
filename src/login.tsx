@@ -1,11 +1,10 @@
 import { useState } from "react";
 
-interface Login {
-    userEmail: string;
-    passWord: string;
+interface LoginProps {
+  onSwitchToRegister: () => void;
 }
 
-function Login() {
+function Login({ onSwitchToRegister }: LoginProps) {
   const [userEmail, setuserEmail] = useState<string>('');
   const [passCode, setpassCode] = useState<string>('');
 
@@ -45,7 +44,7 @@ function Login() {
         </button>  
         <br />
         <p className="text-gray-900 font-bold items-center">If you don't have account</p>  
-        <button className="text-blue font-bold items-center hover:underline text-gray-900">
+        <button type="button" onClick={onSwitchToRegister} className="font-bold items-center text-blue-600 hover:underline">
           Register
         </button> 
       </form>

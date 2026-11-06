@@ -14,11 +14,18 @@ function App(){
 export default App;*/}
 
 
+import { useState } from "react";
 import Login from "./login";
+import Register from "./register"
 function App(){
+  const [isRegistered, setIsRegistered] = useState<boolean>(true);
   return(
     <div className="min-h-screen bg-white text-black">
-      <Login />
+      {isRegistered ? (
+        <Login onSwitchToRegister={() => setIsRegistered(false)} />
+      ) : (
+        <Register onSwitchToLogin={() => setIsRegistered(true)} />
+      )}
     </div>
   );
 }
