@@ -20,7 +20,7 @@ import Register from "./registerform"
 function App(){
   const [isRegistered, setIsRegistered] = useState<boolean>(true);
   return(
-    <div className="min-h-screen bg-white text-black">
+    <div className="min-h-screen bg-white text-black hover:underline text-green">
       {isRegistered ? (
         <Login onSwitchToRegister={() => setIsRegistered(false)} />
       ) : (

@@ -14,10 +14,12 @@ function Register({ onSwitchToLogin}: registerprops){
     return(
         <>
           <input type="text" id="Names" placeholder="Names" value={Names} onChange={(event) => SetNames(event.target.value)}></input>
+          <br />
           <input type="email" id="yourEmail" placeholder="yourEmail@gmail.com" value={Email} onChange={(event) => setEmail(event.target.value)}></input>
-          <button>RegisterNow</button>
+          <br />
+          <button className="text-gray-900 font-bold ">RegisterNow</button>
           <p>Already have an account?{''}
-            <span onClick={onSwitchToLogin} >log-in</span>
+            <span className="text-black text-font hover:underline text-green font-text" onClick={onSwitchToLogin} >log-in</span>
             </p>
         </>
     );
